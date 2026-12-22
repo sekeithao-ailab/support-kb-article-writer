@@ -78,3 +78,9 @@ Then describe a support scenario, or ask for an SOP or help article.
 ## Adapting it
 
 The skill is written for a student support team. To use it elsewhere, change the audience labels ("student-facing"), the list of personal data to strip, and the system names in the templates. The workflow stays the same.
+
+## About
+
+Built by Sekeitha Osborne.
+
+[LinkedIn](https://www.linkedin.com/in/sekeitha-osborne-ab43ab45/) | [More projects](https://github.com/sekeithao-ailab)
